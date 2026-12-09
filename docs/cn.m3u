@@ -133,3 +133,121 @@ http://45.192.97.170:8880/play/165020.m3u8
 http://45.192.97.170:8880/play/165024.m3u8
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
 http://45.192.97.170:8880/play/165033.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS
+http://45.192.97.170:8880/play/153418.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS新闻
+http://45.192.97.170:8880/play/153419.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS欢乐
+http://45.192.97.170:8880/play/153420.m3u8
+#EXTINF:-1 group-title="港澳台",TVBS精彩
+http://45.192.97.170:8880/play/153421.m3u8
+#EXTINF:-1 group-title="港澳台",TVB新闻台
+http://45.192.97.170:8880/play/153394.m3u8
+#EXTINF:-1 group-title="港澳台",三立新闻
+http://45.192.97.170:8880/play/153425.m3u8
+#EXTINF:-1 group-title="港澳台",三立综合
+http://45.192.97.170:8880/play/153426.m3u8
+#EXTINF:-1 group-title="港澳台",东森新闻
+http://45.192.97.170:8880/play/153427.m3u8
+#EXTINF:-1 group-title="港澳台",东森洋片
+http://45.192.97.170:8880/play/153416.m3u8
+#EXTINF:-1 group-title="港澳台",东森电影
+http://45.192.97.170:8880/play/153417.m3u8
+#EXTINF:-1 group-title="港澳台",东森综合
+http://45.192.97.170:8880/play/153428.m3u8
+#EXTINF:-1 group-title="港澳台",中天娱乐
+http://45.192.97.170:8880/play/153429.m3u8
+#EXTINF:-1 group-title="港澳台",中天新闻
+http://45.192.97.170:8880/play/153430.m3u8
+#EXTINF:-1 group-title="港澳台",中视
+http://45.192.97.170:8880/play/153431.m3u8
+#EXTINF:-1 group-title="港澳台",中视新闻
+http://45.192.97.170:8880/play/153432.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰中文
+http://45.192.97.170:8880/play/37303.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰资讯
+http://45.192.97.170:8880/play/37304.m3u8
+#EXTINF:-1 group-title="港澳台",凤凰香港
+http://45.192.97.170:8880/play/37305.m3u8
+#EXTINF:-1 group-title="港澳台",华视
+http://45.192.97.170:8880/play/153436.m3u8
+#EXTINF:-1 group-title="港澳台",台视
+http://45.192.97.170:8880/play/153438.m3u8
+#EXTINF:-1 group-title="港澳台",寰宇新闻台湾
+http://45.192.97.170:8880/play/153442.m3u8
+#EXTINF:-1 group-title="港澳台",明珠台
+http://45.192.97.170:8880/play/153404.m3u8
+#EXTINF:-1 group-title="港澳台",民视
+http://45.192.97.170:8880/play/153444.m3u8
+#EXTINF:-1 group-title="港澳台",民视台湾
+http://45.192.97.170:8880/play/153445.m3u8
+#EXTINF:-1 group-title="港澳台",民视影剧
+http://45.192.97.170:8880/play/153409.m3u8
+#EXTINF:-1 group-title="港澳台",民视新闻
+http://45.192.97.170:8880/play/153446.m3u8
+#EXTINF:-1 group-title="港澳台",民视第一台
+http://45.192.97.170:8880/play/153448.m3u8
+#EXTINF:-1 group-title="港澳台",民视综艺
+http://45.192.97.170:8880/play/153449.m3u8
+#EXTINF:-1 group-title="港澳台",翡翠台
+http://45.192.97.170:8880/play/37300.m3u8
+#EXTINF:-1 group-title="体育频道",BRTV体育休闲
+http://45.192.97.170:8880/play/165039.m3u8
+#EXTINF:-1 group-title="体育频道",CCTV体育赛事备用
+http://45.192.97.170:8880/play/352.m3u8
+#EXTINF:-1 group-title="体育频道",天津体育
+http://45.192.97.170:8880/play/165113.m3u8
+#EXTINF:-1 group-title="体育频道",山东体育休闲
+http://45.192.97.170:8880/play/165045.m3u8
+#EXTINF:-1 group-title="体育频道",广东体育
+http://45.192.97.170:8880/play/1550.m3u8
+#EXTINF:-1 group-title="体育频道",文旅体育
+http://45.192.97.170:8880/play/361.m3u8
+#EXTINF:-1 group-title="体育频道",江苏体育 (576p)
+http://183.207.248.71/gitv/live1/G_JSTY/G_JSTY
+#EXTINF:-1 group-title="电影频道",CHC影迷电影
+http://45.192.97.170:8880/play/165009.m3u8
+#EXTINF:-1 group-title="电影频道",上虞文化影院
+http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8
+#EXTINF:-1 group-title="电影频道",句容影院
+http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd
+#EXTINF:-1 group-title="电影频道",天映电影
+http://45.192.97.170:8880/play/153407.m3u8
+#EXTINF:-1 group-title="电影频道",峨眉电影
+http://45.192.97.170:8880/play/1634.m3u8
+#EXTINF:-1 group-title="电影频道",怀旧剧场
+http://45.192.97.170:8880/play/1831.m3u8
+#EXTINF:-1 group-title="电影频道",浙江教科影院
+http://45.192.97.170:8880/play/11766.m3u8
+#EXTINF:-1 group-title="电影频道",第一剧场
+http://45.192.97.170:8880/play/1830.m3u8
+#EXTINF:-1 group-title="电影频道",精品电影 (1080p)
+http://183.207.248.71/cntv/live1/jdianying/jdianying
+#EXTINF:-1 group-title="电影频道",靖天电影
+http://45.192.97.170:8880/play/153411.m3u8
+#EXTINF:-1 group-title="电影频道",风云剧场
+http://45.192.97.170:8880/play/1832.m3u8
+#EXTINF:-1 group-title="电影频道",龙华电影
+http://45.192.97.170:8880/play/153414.m3u8
+#EXTINF:-1 group-title="少儿频道",内蒙古少儿
+http://45.192.97.170:8880/play/165088.m3u8
+#EXTINF:-1 group-title="少儿频道",动画王国 (1080p)
+http://183.207.248.71/cntv/live1/donghuawg/donghuawg
+#EXTINF:-1 group-title="少儿频道",少儿科教
+http://45.192.97.170:8880/play/362.m3u8
+#EXTINF:-1 group-title="少儿频道",CCTV少儿备用
+http://45.192.97.170:8880/play/349.m3u8
+#EXTINF:-1 group-title="少儿频道",山东少儿
+http://45.192.97.170:8880/play/165050.m3u8
+#EXTINF:-1 group-title="少儿频道",浙江少儿
+http://45.192.97.170:8880/play/1667.m3u8
+#EXTINF:-1 group-title="少儿频道",福州少儿
+http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
+#EXTINF:-1 group-title="少儿频道",金鹰卡通
+http://45.192.97.170:8880/play/1693.m3u8
+#EXTINF:-1 group-title="少儿频道",韩国EBS少儿
+http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
+#EXTINF:-1 group-title="少儿频道",黑龙江少儿
+http://45.192.97.170:8880/play/165060.m3u8
+#EXTINF:-1 group-title="少儿频道",龙华卡通
+http://45.192.97.170:8880/play/153457.m3u8
