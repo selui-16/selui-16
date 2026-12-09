@@ -1,0 +1,39 @@
+name: update-iptv
+
+on:
+  schedule:
+    - cron: "30 21 * * *"      # 每天 05:30（北京时间）
+  workflow_dispatch:            # 也可在 Actions 页面手动 Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-iptv
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 更新清单
+        run: python3 update.py
+
+      - name: 提交变更
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- docs/cn.m3u; then
+            echo "本次没有新增频道，跳过提交"
+            exit 0
+          fi
+          total=$(grep -c '^#EXTINF' docs/cn.m3u)
+          git add docs/cn.m3u
+          git commit -m "chore: 更新直播源（共 ${total} 个频道）"
+          git push
