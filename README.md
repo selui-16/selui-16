@@ -12,6 +12,13 @@
 `docs/cn.m3u` 当前 126 个频道：央视 28、卫视 39、港澳台 29、体育 7、电影 12、少儿 11。
 已写入 `x-tvg-url="http://epg.51zmt.top:8000/e.xml"`，TiviMate / DIYP 导入后会自动拉节目单。
 
+## KataBump 容器中转源
+
+`docs/kb-live.txt` 是给 KataBump 免费容器订阅服务拉取用的可用列表（本机定时探测、剔除死链后的版本），由本机定时任务探测后自动提交推送。容器内 `app.py` 启动时及每 30 分钟从下列地址拉取，拉取失败回退容器内现有缓存：
+
+- `https://raw.githubusercontent.com/selui-16/selui-16/main/docs/kb-live.txt`
+- `https://cdn.jsdelivr.net/gh/selui-16/selui-16@main/docs/kb-live.txt`
+
 ## 每日自动更新
 
 `.github/workflows/update-iptv.yml` 每天 05:30（北京时间）跑一次，也可在 Actions 页面手动 Run workflow：
