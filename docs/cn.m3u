@@ -186,7 +186,7 @@ http://45.192.97.170:8880/play/153429.m3u8
 #EXTINF:-1 tvg-name="中天新闻" group-title="港澳台",中天新闻
 http://45.192.97.170:8880/play/153430.m3u8
 #EXTINF:-1 tvg-name="中天新闻备用" group-title="港澳台",中天新闻备用
-http://dev.sugonedu.com:8081/live/999ztxw.m3u8?hls_ctx=20738450
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
 #EXTINF:-1 tvg-name="中视" group-title="港澳台",中视
 http://45.192.97.170:8880/play/153431.m3u8
 #EXTINF:-1 tvg-name="中视新闻" group-title="港澳台",中视新闻
