@@ -12,6 +12,28 @@
 `docs/cn.m3u` 当前 126 个频道：央视 28、卫视 39、港澳台 29、体育 7、电影 12、少儿 11。
 已写入 `x-tvg-url="http://epg.51zmt.top:8000/e.xml"`，TiviMate / DIYP 导入后会自动拉节目单。
 
+## TVBox 点播接口（影视源）
+
+`docs/tvbox.json` 是给 TVBox / 影视点播客户端用的站点配置，标准格式（`"type": 3`，全部为苹果CMS v10 采集站），安卓盒子与 TVBox Desktop 通用。把它填进客户端的「配置地址」，不是填某个站的 `api.php/provide/vod`。
+
+- jsDelivr（推荐）
+  `https://cdn.jsdelivr.net/gh/selui-16/selui-16@main/docs/tvbox.json`
+- GitHub 原始文件
+  `https://raw.githubusercontent.com/selui-16/selui-16/main/docs/tvbox.json`
+
+当前 4 个站点（2026-12-28 实测影片量）：
+
+| key | 名称 | 状态 |
+|---|---|---|
+| bfzy | 暴风资源 | 17.7 万部，可用 |
+| zuidapi | 最大资源 | 12.8 万部，可用 |
+| jinying | 金鹰资源 | 12.2 万部，可用 |
+| xxavs | XXAVS | 接口返回 `closed`，站点能列出来但暂无内容，等站长放开采集 |
+
+改源方式：在 `docs/tvbox.json` 的 `sites` 里复制一段，改 `key` / `name` / `api` 三个字段即可。`type` 固定填数字 `3`（安卓盒子只认数字；TVBox Desktop 写 `"cms"` 或 `3` 都行）。jsDelivr 有缓存，改完几分钟后生效，客户端里填的地址不用动。
+
+判断某个采集接口是否存活：浏览器打开 `接口地址/?ac=list`，返回 `{"code":1,...,"total":数字}` 就是活的，返回 `closed` 就是站长关了采集。
+
 ## KataBump 容器中转源
 
 `docs/kb-live.txt` 是给 KataBump 免费容器订阅服务拉取用的可用列表（本机定时探测、剔除死链后的版本），由本机定时任务探测后自动提交推送。容器内 `app.py` 启动时及每 30 分钟从下列地址拉取，拉取失败回退容器内现有缓存：
