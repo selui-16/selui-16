@@ -247,6 +247,10 @@ http://112.25.48.68/live/program/live/hdnba5/4000000/mnf.m3u8
 http://112.25.48.68/live/program/live/hdnba7/4000000/mnf.m3u8
 #EXTINF:-1 tvg-name="篮球资讯 (576p)" group-title="体育频道",篮球资讯 (576p)
 http://223.110.245.139/PLTV/4/224/3221227023/index.m3u8
+#EXTINF:-1 tvg-name="CHC Action" group-title="电影频道",CHC Action
+http://27.41.251.17:1080/hls/523/index.m3u8
+#EXTINF:-1 tvg-name="CHC Home Theater" group-title="电影频道",CHC Home Theater
+http://27.41.251.17:1080/hls/525/index.m3u8
 #EXTINF:-1 tvg-name="CHC影迷电影" group-title="电影频道",CHC影迷电影
 http://45.192.97.170:8880/play/165009.m3u8
 #EXTINF:-1 tvg-name="上虞文化影院" group-title="电影频道",上虞文化影院
